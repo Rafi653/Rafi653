@@ -42,12 +42,14 @@ Senior Data Engineer who builds cloud data platforms and AI agents that work ove
 ## Research profiles
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1211--4088-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1211-4088)
+[![OpenReview](https://img.shields.io/badge/OpenReview-~Mohammad__Rafi__Shaik1-8C1B13)](https://openreview.net/profile?id=~Mohammad_Rafi_Shaik1)
 
 - **[ORCID](https://orcid.org/0009-0004-1211-4088)** — `0009-0004-1211-4088`
-- **OpenReview** — pending; link ORCID when your profile is activated
+- **[OpenReview](https://openreview.net/profile?id=~Mohammad_Rafi_Shaik1)** — `~Mohammad_Rafi_Shaik1`
 
 ## Connect
 
 - **Email:** shaikrafi1257@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/raafy)
 - [ORCID](https://orcid.org/0009-0004-1211-4088)
+- [OpenReview](https://openreview.net/profile?id=~Mohammad_Rafi_Shaik1)
