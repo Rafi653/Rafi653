@@ -48,5 +48,6 @@ Senior Data Engineer who builds cloud data platforms and AI agents that work ove
 
 ## Connect
 
+- **Email:** shaikrafi1257@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/raafy)
 - [ORCID](https://orcid.org/0009-0004-1211-4088)
