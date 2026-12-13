@@ -39,6 +39,14 @@ Senior Data Engineer who builds cloud data platforms and AI agents that work ove
 - [**lets_manifest**](https://github.com/Rafi653/lets_manifest): full-stack journaling and goal-tracking app
 - [**Deen-Hidaya**](https://github.com/Rafi653/Deen-Hidaya): Quran platform with audio recitations and translations
 
+## Research profiles
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1211--4088-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1211-4088)
+
+- **[ORCID](https://orcid.org/0009-0004-1211-4088)** — `0009-0004-1211-4088`
+- **OpenReview** — pending; link ORCID when your profile is activated
+
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/raafy)
+- [LinkedIn](https://www.linkedin.com/in/raafy)
+- [ORCID](https://orcid.org/0009-0004-1211-4088)
